@@ -1,0 +1,18 @@
+# Kubernetes secrets (güvenlik için)
+*secret*.yaml
+!*secret*.example.yaml
+
+# Kişisel ingress dosyaları
+wordpress-ingress.yaml
+
+# Geçici dosyalar
+*.tmp
+*.log
+
+# IDE dosyaları
+.vscode/
+.idea/
+
+# OS dosyaları
+.DS_Store
+Thumbs.db
